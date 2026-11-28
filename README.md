@@ -1,70 +1,80 @@
-# Shashwata Nandi
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/name.svg">
+    <img src="./assets/name-static.svg" alt="Shashwata Nandi">
+  </picture>
+</h1>
 
-**Full-stack developer working on applied AI and evidence review.**
+**Computer Science & Engineering undergraduate at the University of Dhaka**
 
-I build computer vision and full-stack tools that let people trace a result back to its source. My projects range from mapping defects on fabric rolls and checking factory reports to turning operator notes into a validated energy schedule.
+I build full-stack web and desktop applications, browser-based robotics tools, and applied AI systems. My projects include a league manager, a 3D robot-arm simulator, a bilingual document reviewer, and a C++ football game.
 
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/inspection.svg">
-  <img src="./assets/inspection-static.svg" alt="A woven fabric sample connects to a checked evidence record.">
-</picture>
+[LinkedIn](https://www.linkedin.com/in/shashwata-nandi-934bb7304/)
 
-## Tech Stack
+## Experience
+
+**Data Annotator (part-time) · Genmorphics AI** · May 2026–present · Remote
+
+I label image, text, and video data for machine learning and computer vision projects. I follow annotation guidelines, check labels for accuracy, and collaborate with a remote team.
+
+## Selected projects
+
+### Full-stack, desktop, and games
+
+- **[Football League Management](https://github.com/Shashwata2004/football-league-management)** manages registration, fixtures, lineups, match simulation, and standings. Role-based views support team managers, league admins, and fans. *Next.js · TypeScript · Express · PostgreSQL*
+- **[Travel & Tourism](https://github.com/Shashwata2004/Travel-Tourism)** is a JavaFX desktop booking app with a Spring Boot REST API for destinations, travel packages, and hotel reservations. *Java · Spring Boot · JavaFX · PostgreSQL*
+- **[Precision Kick](https://github.com/Shashwata2004/precision_kick_gameProject)** is a three-level 2D football game with obstacle and shooting phases, player profiles, and persistent high scores. *C++ · SDL2*
+
+### Robotics and real-time systems
+
+- **[Vantage Robotics Simulation Suite](https://github.com/Shashwata2004/TECHATHON_DU_Synapse)** simulates a six-axis robot arm in the browser. I worked on URDF model rendering and motion controls. The project includes forward and inverse kinematics, telemetry, joystick and voice controls, and an emergency-stop workflow. *Next.js · TypeScript · Three.js · React Three Fiber*
+- **[Smart Office Monitor](https://github.com/Shashwata2004/Techathon2026-DU_Synapse)** tracks 15 simulated devices across three rooms. A WebSocket dashboard and Discord bot expose live power use, controls, and after-hours alerts. *Python · FastAPI · React · WebSockets · discord.py*
+
+### Applied AI and computer vision
+
+- **[SafetyProof AI](https://github.com/Shashwata2004/SafetyProof)** cross-checks English and Bangla factory inspection findings against supporting documents. Reviewers can open page-level citations, match corrective actions, and request missing evidence. *Next.js · FastAPI · Gemini API · Supabase · pgvector*
+- **[ThreadEye AI](https://github.com/Shashwata2004/threadeye-ai)** maps defects to locations on a fabric roll. I worked on YOLOX-S fine-tuning, ONNX CPU inference, and inspector workflows. The prototype supports four-point scoring, resumable inspections, and bilingual reports. [Evaluation on simulated footage](https://github.com/Shashwata2004/threadeye-ai/blob/main/docs/impact/REPORT.md). *Python · PyTorch · ONNX Runtime · OpenCV · Next.js*
+
+## Tech stack
 
 <p align="center">
   <img src="./assets/stack/python.svg" alt="Python">
   <img src="./assets/stack/typescript.svg" alt="TypeScript">
+  <img src="./assets/stack/java.svg" alt="Java">
+  <img src="./assets/stack/cpp.svg" alt="C++">
   <img src="./assets/stack/react.svg" alt="React">
   <img src="./assets/stack/nextjs.svg" alt="Next.js">
-  <img src="./assets/stack/java.svg" alt="Java">
+  <br>
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI">
   <img src="./assets/stack/spring-boot.svg" alt="Spring Boot">
+  <img src="./assets/stack/threejs.svg" alt="Three.js">
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL">
+  <img src="./assets/stack/supabase.svg" alt="Supabase">
   <br>
   <img src="./assets/stack/opencv.svg" alt="OpenCV">
   <img src="./assets/stack/yolox.svg" alt="YOLOX">
   <img src="./assets/stack/pytorch.svg" alt="PyTorch">
   <img src="./assets/stack/onnx-runtime.svg" alt="ONNX Runtime">
   <img src="./assets/stack/numpy.svg" alt="NumPy">
-  <br>
-  <img src="./assets/stack/fastapi.svg" alt="FastAPI">
-  <img src="./assets/stack/docker.svg" alt="Docker">
-  <img src="./assets/stack/supabase.svg" alt="Supabase">
-  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL">
-  <img src="./assets/stack/github-actions.svg" alt="GitHub Actions">
 </p>
 
-## Selected projects
+I also work with C, JavaScript, Kotlin, Node.js, Express, Angular, JavaFX, Tailwind CSS, SDL2, and Docker.
 
-### [ThreadEye AI](https://github.com/Shashwata2004/threadeye-ai)
+## Recognition
 
-Fabric inspection prototype that maps detected defects to positions on a roll. Inspectors can correct detections, review four-point scores, and export photo-backed reports. I worked on fine-tuning YOLOX-S, integrating CPU inference with ONNX Runtime, and building inspector workflows. The training pipeline groups near-duplicate images before splitting the dataset. We evaluated the detector on simulated line-scan footage. [Model evaluation](https://github.com/Shashwata2004/threadeye-ai/blob/main/docs/impact/REPORT.md)
+- **First prize**, CoU AI Hackathon 2026 with SafetyProof AI and team DU_Synapse.
+- **Final-stage selection**, International AI Builders Congress 2026 with ThreadEye AI.
+- **Main-event selection**, TECHATHON Nationals & Rover Summit 2026 with Vantage Robotics.
 
-*Python · PyTorch · YOLOX-S · ONNX Runtime · OpenCV · NumPy · FastAPI · Next.js*
+## Education and competitive programming
 
-### [SafetyProof AI](https://github.com/Shashwata2004/SafetyProof)
+**University of Dhaka** · B.Sc. in Computer Science & Engineering · Expected 2028
 
-Review workspace for garment-factory inspection reports. It reads English and Bangla PDFs, flags findings for review, and links each cited passage to its source page. I worked on document validation, reviewer workflows, and follow-up inspections. [Evaluation harness](https://github.com/Shashwata2004/SafetyProof/tree/main/evaluation)
+I placed ninth in Barishal Board in HSC Science.
 
-*Python · FastAPI · Tesseract · Gemini · Next.js · Supabase*
-
-### [GridWise](https://github.com/Shashwata2004/BUP_HT)
-
-Energy scheduling API that extracts constraints from operator notes, solves a 24-hour solar, battery, and grid schedule, and independently checks the plan before returning it.
-
-*Python · FastAPI · Pydantic · Groq · SciPy/HiGHS*
-
-### [Football League Management](https://github.com/Shashwata2004/football-league-management)
-
-DBMS course project that handles registrations, fixture generation, lineup approvals, match simulation, and standings. The web app and API share TypeScript schemas, with relational constraints and tests for league rules.
-
-*TypeScript · Next.js · Express · PostgreSQL · Zod*
-
-[Travel & Tourism](https://github.com/Shashwata2004/Travel-Tourism) pairs a JavaFX booking client with a Spring Boot REST API and PostgreSQL.
-
-Also see [Smart Office Monitor](https://github.com/Shashwata2004/Techathon2026-DU_Synapse), a live WebSocket dashboard and Discord bot for simulated office energy use.
+I have solved 150+ problems on [Codeforces](https://codeforces.com/profile/Shashwata_csedu30) and 200+ on [LeetCode](https://leetcode.com/u/qpnqnA3bTQ/), and reached 2 stars on [CodeChef](https://www.codechef.com/users/shashwata23).
 
 ## GitHub activity
-
-**367 contributions across 48 active days** in GitHub’s 2026 calendar through 28 November 2026.
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/activity-scan.svg">
@@ -73,8 +83,4 @@ Also see [Smart Office Monitor](https://github.com/Shashwata2004/Techathon2026-D
 
 31 May–28 November 2026 · [Replay the scan](./assets/activity-scan.svg?raw=true) · [View contribution history](https://github.com/Shashwata2004?tab=overview#js-contribution-activity)
 
-<!-- Refresh the heatmap with python3 scripts/render_contributions.py and update the dates and totals above. -->
-
-## Connect
-
-For questions or collaboration around fabric inspection and model evaluation, [start a thread in ThreadEye’s issue tracker](https://github.com/Shashwata2004/threadeye-ai/issues). [Browse all repositories](https://github.com/Shashwata2004?tab=repositories).
+<!-- Refresh the heatmap with python3 scripts/render_contributions.py and update the dates above. -->
