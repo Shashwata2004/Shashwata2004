@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106.75" height="28" role="img" aria-label="ANGULAR" viewBox="0 0 106.75 28">
+  <title>ANGULAR</title>
+  <g shape-rendering="crispEdges">
+    <rect width="106.75" height="28" fill="#a60e58" />
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <svg fill="white" viewBox="0 0 24 24" x="9" y="7" width="14" height="14">
+      <title>Angular</title>
+      <path d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z" />
+    </svg>
+    <text transform="scale(.1)" x="633.75" y="175" textLength="627.5" font-weight="bold">ANGULAR</text>
+  </g>
+</svg>
