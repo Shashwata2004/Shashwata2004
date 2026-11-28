@@ -9,9 +9,21 @@ I build software that helps people check what a model found, trace it back to th
   <img src="./assets/inspection-static.svg" alt="A woven fabric sample connects to a checked evidence record.">
 </picture>
 
-## Working stack
+## Tech Stack
 
-![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![Next.js](assets/stack/nextjs.svg) ![FastAPI](assets/stack/fastapi.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Docker](assets/stack/docker.svg)
+<p align="center">
+  <img src="./assets/stack/python.svg" alt="Python">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript">
+  <img src="./assets/stack/react.svg" alt="React">
+  <img src="./assets/stack/nextjs.svg" alt="Next.js">
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI">
+  <img src="./assets/stack/opencv.svg" alt="OpenCV">
+  <br>
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL">
+  <img src="./assets/stack/supabase.svg" alt="Supabase">
+  <img src="./assets/stack/docker.svg" alt="Docker">
+  <img src="./assets/stack/github-actions.svg" alt="GitHub Actions">
+</p>
 
 ## Selected projects
 
