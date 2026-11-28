@@ -5,7 +5,7 @@
   </picture>
 </h1>
 
-I build full-stack web and desktop applications, browser-based robotics tools, and applied AI systems. My projects include a league manager, a 3D robot-arm simulator, a bilingual document reviewer, and a C++ football game.
+I build software and enjoy taking ideas from early prototypes to tools people can use.
 
 [LinkedIn](https://www.linkedin.com/in/shashwata-nandi-934bb7304/)
 
