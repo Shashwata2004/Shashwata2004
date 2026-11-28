@@ -5,17 +5,9 @@
   </picture>
 </h1>
 
-**Computer Science & Engineering undergraduate at the University of Dhaka**
-
 I build full-stack web and desktop applications, browser-based robotics tools, and applied AI systems. My projects include a league manager, a 3D robot-arm simulator, a bilingual document reviewer, and a C++ football game.
 
 [LinkedIn](https://www.linkedin.com/in/shashwata-nandi-934bb7304/)
-
-## Experience
-
-**Data Annotator (part-time) · Genmorphics AI** · May 2026–present · Remote
-
-I label image, text, and video data for machine learning and computer vision projects. I follow annotation guidelines, check labels for accuracy, and collaborate with a remote team.
 
 ## Selected projects
 
@@ -59,28 +51,3 @@ I label image, text, and video data for machine learning and computer vision pro
 </p>
 
 I also work with C, JavaScript, Kotlin, Node.js, Express, Angular, JavaFX, Tailwind CSS, SDL2, and Docker.
-
-## Recognition
-
-- **First prize**, CoU AI Hackathon 2026 with SafetyProof AI and team DU_Synapse.
-- **Final-stage selection**, International AI Builders Congress 2026 with ThreadEye AI.
-- **Main-event selection**, TECHATHON Nationals & Rover Summit 2026 with Vantage Robotics.
-
-## Education and competitive programming
-
-**University of Dhaka** · B.Sc. in Computer Science & Engineering · Expected 2028
-
-I placed ninth in Barishal Board in HSC Science.
-
-I have solved 150+ problems on [Codeforces](https://codeforces.com/profile/Shashwata_csedu30) and 200+ on [LeetCode](https://leetcode.com/u/qpnqnA3bTQ/), and reached 2 stars on [CodeChef](https://www.codechef.com/users/shashwata23).
-
-## GitHub activity
-
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/activity-scan.svg">
-  <img src="./assets/activity.svg" alt="GitHub contribution heatmap from 31 May to 28 November 2026. Brighter cells indicate days with more contributions.">
-</picture>
-
-31 May–28 November 2026 · [Replay the scan](./assets/activity-scan.svg?raw=true) · [View contribution history](https://github.com/Shashwata2004?tab=overview#js-contribution-activity)
-
-<!-- Refresh the heatmap with python3 scripts/render_contributions.py and update the dates above. -->
