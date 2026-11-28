@@ -2,7 +2,7 @@
 
 **Full-stack developer working on applied AI and evidence review.**
 
-I build software that helps people check what a model found, trace it back to the source, and make a decision. My recent projects span fabric inspection, factory document review, and energy scheduling.
+I build computer vision and full-stack tools that let people trace a result back to its source. My projects range from mapping defects on fabric rolls and checking factory reports to turning operator notes into a validated energy schedule.
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/inspection.svg">
@@ -64,7 +64,16 @@ Also see [Smart Office Monitor](https://github.com/Shashwata2004/Techathon2026-D
 
 ## GitHub activity
 
-**367 contributions across 48 active days** in GitHub’s 2026 calendar through 28 November 2026. [View contribution history](https://github.com/Shashwata2004?tab=overview#js-contribution-activity).
+**367 contributions across 48 active days** in GitHub’s 2026 calendar through 28 November 2026.
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/activity-scan.svg">
+  <img src="./assets/activity.svg" alt="GitHub contribution heatmap from 31 May to 28 November 2026. Brighter cells indicate days with more contributions.">
+</picture>
+
+31 May–28 November 2026 · [Replay the scan](./assets/activity-scan.svg?raw=true) · [View contribution history](https://github.com/Shashwata2004?tab=overview#js-contribution-activity)
+
+<!-- Refresh the heatmap with python3 scripts/render_contributions.py and update the dates and totals above. -->
 
 ## Connect
 
