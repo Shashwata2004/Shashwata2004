@@ -1,11 +1,11 @@
 <h1>
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/name.svg">
-    <img src="./assets/name-static.svg" alt="Shashwata Nandi">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/greeting.svg">
+    <img src="./assets/greeting-static.svg" alt="Hi, I’m Shashwata Nandi">
   </picture>
 </h1>
 
-I build software.
+I enjoy building meaningful software, exploring intelligent technologies, and turning ideas into practical solutions.
 
 [LinkedIn](https://www.linkedin.com/in/shashwata-nandi-934bb7304/)
 
