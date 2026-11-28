@@ -5,7 +5,7 @@
   </picture>
 </h1>
 
-I build software and enjoy taking ideas from early prototypes to tools people can use.
+I build software.
 
 [LinkedIn](https://www.linkedin.com/in/shashwata-nandi-934bb7304/)
 
