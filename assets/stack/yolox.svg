@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88.25" height="28" role="img" aria-label="YOLOX" viewBox="0 0 88.25 28">
+  <title>YOLOX</title>
+  <g shape-rendering="crispEdges">
+    <rect width="88.25" height="28" fill="#80287b" />
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <svg viewBox="0 0 24 24" x="9" y="7" width="14" height="14">
+      <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="12" cy="12" r="2.25" fill="#fff" />
+    </svg>
+    <text transform="scale(.1)" x="541.25" y="175" textLength="442.5" font-weight="bold">YOLOX</text>
+  </g>
+</svg>
