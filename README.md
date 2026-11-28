@@ -1,16 +1,50 @@
-## Hi there 👋
+# Shashwata Nandi
 
-<!--
-**Shashwata2004/Shashwata2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer working on applied AI and evidence review.**
 
-Here are some ideas to get you started:
+I build software that helps people check what a model found, trace it back to the source, and make a decision. My recent projects span fabric inspection, factory document review, and energy scheduling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/inspection.svg">
+  <img src="./assets/inspection-static.svg" alt="A woven fabric sample connects to a checked evidence record.">
+</picture>
+
+## Working stack
+
+![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![Next.js](assets/stack/nextjs.svg) ![FastAPI](assets/stack/fastapi.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Docker](assets/stack/docker.svg)
+
+## Selected projects
+
+### [ThreadEye AI](https://github.com/Shashwata2004/threadeye-ai)
+
+Fabric inspection prototype that maps detected defects to positions on a roll. Inspectors can correct detections, review four-point scores, and export photo-backed reports. I worked on model integration, inspection workflows, and evidence exports. The trained detector was tested on simulated footage. [Model evaluation](https://github.com/Shashwata2004/threadeye-ai/blob/main/docs/impact/REPORT.md)
+
+*Python · FastAPI · OpenCV · YOLOX · ONNX Runtime · Next.js*
+
+### [SafetyProof AI](https://github.com/Shashwata2004/SafetyProof)
+
+Review workspace for garment-factory inspection reports. It reads English and Bangla PDFs, flags findings for review, and links each cited passage to its source page. I worked on document validation, reviewer workflows, and follow-up inspections. [Evaluation harness](https://github.com/Shashwata2004/SafetyProof/tree/main/evaluation)
+
+*Python · FastAPI · Tesseract · Gemini · Next.js · Supabase*
+
+### [GridWise](https://github.com/Shashwata2004/BUP_HT)
+
+Energy scheduling API that extracts constraints from operator notes, solves a 24-hour solar, battery, and grid schedule, and independently checks the plan before returning it.
+
+*Python · FastAPI · Pydantic · Groq · SciPy/HiGHS*
+
+### [Football League Management](https://github.com/Shashwata2004/football-league-management)
+
+DBMS course project that handles registrations, fixture generation, lineup approvals, match simulation, and standings. The web app and API share TypeScript schemas, with relational constraints and tests for league rules.
+
+*TypeScript · Next.js · Express · PostgreSQL · Zod*
+
+Also see [Smart Office Monitor](https://github.com/Shashwata2004/Techathon2026-DU_Synapse), a live WebSocket dashboard and Discord bot for simulated office energy use.
+
+## GitHub activity
+
+**367 contributions across 48 active days** in GitHub’s 2026 calendar through 28 November 2026. [View contribution history](https://github.com/Shashwata2004?tab=overview#js-contribution-activity).
+
+## Connect
+
+For questions or collaboration around fabric inspection and model evaluation, [start a thread in ThreadEye’s issue tracker](https://github.com/Shashwata2004/threadeye-ai/issues). [Browse all repositories](https://github.com/Shashwata2004?tab=repositories).
