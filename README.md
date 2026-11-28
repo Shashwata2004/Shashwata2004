@@ -16,12 +16,19 @@ I build software that helps people check what a model found, trace it back to th
   <img src="./assets/stack/typescript.svg" alt="TypeScript">
   <img src="./assets/stack/react.svg" alt="React">
   <img src="./assets/stack/nextjs.svg" alt="Next.js">
-  <img src="./assets/stack/fastapi.svg" alt="FastAPI">
-  <img src="./assets/stack/opencv.svg" alt="OpenCV">
+  <img src="./assets/stack/java.svg" alt="Java">
+  <img src="./assets/stack/spring-boot.svg" alt="Spring Boot">
   <br>
-  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL">
-  <img src="./assets/stack/supabase.svg" alt="Supabase">
+  <img src="./assets/stack/opencv.svg" alt="OpenCV">
+  <img src="./assets/stack/yolox.svg" alt="YOLOX">
+  <img src="./assets/stack/pytorch.svg" alt="PyTorch">
+  <img src="./assets/stack/onnx-runtime.svg" alt="ONNX Runtime">
+  <img src="./assets/stack/numpy.svg" alt="NumPy">
+  <br>
+  <img src="./assets/stack/fastapi.svg" alt="FastAPI">
   <img src="./assets/stack/docker.svg" alt="Docker">
+  <img src="./assets/stack/supabase.svg" alt="Supabase">
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL">
   <img src="./assets/stack/github-actions.svg" alt="GitHub Actions">
 </p>
 
@@ -29,9 +36,9 @@ I build software that helps people check what a model found, trace it back to th
 
 ### [ThreadEye AI](https://github.com/Shashwata2004/threadeye-ai)
 
-Fabric inspection prototype that maps detected defects to positions on a roll. Inspectors can correct detections, review four-point scores, and export photo-backed reports. I worked on model integration, inspection workflows, and evidence exports. The trained detector was tested on simulated footage. [Model evaluation](https://github.com/Shashwata2004/threadeye-ai/blob/main/docs/impact/REPORT.md)
+Fabric inspection prototype that maps detected defects to positions on a roll. Inspectors can correct detections, review four-point scores, and export photo-backed reports. I worked on fine-tuning YOLOX-S, integrating CPU inference with ONNX Runtime, and building inspector workflows. The training pipeline groups near-duplicate images before splitting the dataset. We evaluated the detector on simulated line-scan footage. [Model evaluation](https://github.com/Shashwata2004/threadeye-ai/blob/main/docs/impact/REPORT.md)
 
-*Python · FastAPI · OpenCV · YOLOX · ONNX Runtime · Next.js*
+*Python · PyTorch · YOLOX-S · ONNX Runtime · OpenCV · NumPy · FastAPI · Next.js*
 
 ### [SafetyProof AI](https://github.com/Shashwata2004/SafetyProof)
 
@@ -50,6 +57,8 @@ Energy scheduling API that extracts constraints from operator notes, solves a 24
 DBMS course project that handles registrations, fixture generation, lineup approvals, match simulation, and standings. The web app and API share TypeScript schemas, with relational constraints and tests for league rules.
 
 *TypeScript · Next.js · Express · PostgreSQL · Zod*
+
+[Travel & Tourism](https://github.com/Shashwata2004/Travel-Tourism) pairs a JavaFX booking client with a Spring Boot REST API and PostgreSQL.
 
 Also see [Smart Office Monitor](https://github.com/Shashwata2004/Techathon2026-DU_Synapse), a live WebSocket dashboard and Discord bot for simulated office energy use.
 
