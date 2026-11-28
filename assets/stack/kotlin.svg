@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94.5" height="28" role="img" aria-label="KOTLIN" viewBox="0 0 94.5 28">
+  <title>KOTLIN</title>
+  <g shape-rendering="crispEdges">
+    <rect width="94.5" height="28" fill="#6334b6" />
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <svg fill="white" viewBox="0 0 24 24" x="9" y="7" width="14" height="14">
+      <title>Kotlin</title>
+      <path d="M24 24H0V0h24L12 12Z" />
+    </svg>
+    <text transform="scale(.1)" x="572.5" y="175" textLength="505" font-weight="bold">KOTLIN</text>
+  </g>
+</svg>

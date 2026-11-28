@@ -48,6 +48,16 @@ I enjoy building meaningful software, exploring intelligent technologies, and tu
   <img src="./assets/stack/pytorch.svg" alt="PyTorch">
   <img src="./assets/stack/onnx-runtime.svg" alt="ONNX Runtime">
   <img src="./assets/stack/numpy.svg" alt="NumPy">
+  <br>
+  <img src="./assets/stack/c.svg" alt="C">
+  <img src="./assets/stack/javascript.svg" alt="JavaScript">
+  <img src="./assets/stack/kotlin.svg" alt="Kotlin">
+  <img src="./assets/stack/nodejs.svg" alt="Node.js">
+  <img src="./assets/stack/express.svg" alt="Express">
+  <br>
+  <img src="./assets/stack/angular.svg" alt="Angular">
+  <img src="./assets/stack/javafx.svg" alt="JavaFX">
+  <img src="./assets/stack/tailwind-css.svg" alt="Tailwind CSS">
+  <img src="./assets/stack/sdl2.svg" alt="SDL2">
+  <img src="./assets/stack/docker.svg" alt="Docker">
 </p>
-
-I also work with C, JavaScript, Kotlin, Node.js, Express, Angular, JavaFX, Tailwind CSS, SDL2, and Docker.
